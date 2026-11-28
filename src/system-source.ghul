@@ -41,7 +41,7 @@ namespace Dashboard is
             let since = now() - _previous_at
 
             if since < minimum_window_ms then
-                Tasks.Thread.sleep(cast int(minimum_window_ms - since))
+                System.Threading.Thread.sleep(cast int(minimum_window_ms - since))
             fi
 
             let result = SYSTEM()
